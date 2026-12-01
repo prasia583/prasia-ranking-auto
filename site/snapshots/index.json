@@ -1,5 +1,18 @@
 [
   {
+    "label": "2026-12-01",
+    "file": "ranking_2026_12_01.json",
+    "statsFile": "stats_ranking_2026_12_01.json",
+    "statsMembersFile": "stats_members_ranking_2026_12_01.json",
+    "rows": 4554,
+    "sheet": "Nexon API",
+    "collectedAt": "2026-12-01T18:35:40+09:00",
+    "characters": 77873,
+    "servers": 127,
+    "complete": true,
+    "requests": 1016
+  },
+  {
     "label": "2026-11-30",
     "file": "ranking_2026_11_30.json",
     "statsFile": "stats_ranking_2026_11_30.json",
@@ -761,19 +774,6 @@
     "rows": 4561,
     "sheet": "Nexon API",
     "collectedAt": "2026-10-03T09:00:30+09:00",
-    "characters": 77873,
-    "servers": 127,
-    "complete": true,
-    "requests": 1016
-  },
-  {
-    "label": "2026-10-02",
-    "file": "ranking_2026_10_02.json",
-    "statsFile": "stats_ranking_2026_10_02.json",
-    "statsMembersFile": "stats_members_ranking_2026_10_02.json",
-    "rows": 4562,
-    "sheet": "Nexon API",
-    "collectedAt": "2026-10-02T09:14:20+09:00",
     "characters": 77873,
     "servers": 127,
     "complete": true,
